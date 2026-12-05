@@ -1,6 +1,6 @@
 using System;
 
-namespace SoftEngine.Math
+namespace Contyer.Core.Math
 {
     public static class MathHelper
     {

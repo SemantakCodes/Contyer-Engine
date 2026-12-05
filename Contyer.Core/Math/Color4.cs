@@ -1,6 +1,6 @@
 using System;
 
-namespace SoftEngine.Math
+namespace Contyer.Core.Math
 {
     public struct Color4 : IEquatable<Color4>
     {
@@ -33,6 +33,10 @@ namespace SoftEngine.Math
         public static Color4 Yellow => new Color4(1f, 1f, 0f);
         public static Color4 Cyan => new Color4(0f, 1f, 1f);
         public static Color4 Magenta => new Color4(1f, 0f, 1f);
+
+        public static Color4 Gray => new Color4(0.5f, 0.5f, 0.5f);
+        public static Color4 DarkGray => new Color4(0.25f, 0.25f, 0.25f);
+        public static Color4 Orange => new Color4(1f, 0.65f, 0f);
 
         public uint ToArgb()
         {
@@ -88,7 +92,7 @@ namespace SoftEngine.Math
             return R == other.R && G == other.G && B == other.B && A == other.A;
         }
 
-        public override bool Equals(object obj)
+        public override bool Equals(object? obj)
         {
             return obj is Color4 other && Equals(other);
         }

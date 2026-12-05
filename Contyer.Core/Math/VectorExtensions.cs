@@ -1,7 +1,7 @@
 using System;
 using System.Numerics;
 
-namespace SoftEngine.Math
+namespace Contyer.Core.Math
 {
     public static class VectorExtensions
     {

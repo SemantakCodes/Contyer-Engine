@@ -1,15 +1,15 @@
 using System;
 using System.Numerics;
-using SoftEngine.Math;
+using Contyer.Core.Math;
 
-namespace SoftEngine.Core
+namespace Contyer.Core.Core
 {
     public class Camera
     {
         public Vector3 Position { get; set; }
         public Vector3 Target { get; set; }
         public Vector3 Up { get; set; } = Vector3.UnitY;
-        public float FieldOfView { get; set; } = MathF.PI / 3f; // 60 degrees
+        public float FieldOfView { get; set; } = MathF.PI / 3f;
         public float AspectRatio { get; set; } = 16f / 9f;
         public float NearPlane { get; set; } = 0.1f;
         public float FarPlane { get; set; } = 1000f;

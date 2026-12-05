@@ -1,6 +1,13 @@
 # Build outputs
 bin/
 obj/
+publish/
+*.binlog
+
+# Rendered media / test artifacts
+*.mp4
+*.mp3
+*.wav
 
 # IDE
 .vs/

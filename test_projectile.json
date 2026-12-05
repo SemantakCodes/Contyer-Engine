@@ -1,0 +1,13 @@
+{
+  "scene": "projectile",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "durationSec": 7,
+  "params": {
+    "v0": 40,
+    "angle_deg": 45,
+    "height": 12,
+    "gravity": 9.81
+  }
+}

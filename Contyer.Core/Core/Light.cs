@@ -1,8 +1,8 @@
 using System;
 using System.Numerics;
-using SoftEngine.Math;
+using Contyer.Core.Math;
 
-namespace SoftEngine.Core
+namespace Contyer.Core.Core
 {
     public enum LightType
     {
@@ -27,7 +27,7 @@ namespace SoftEngine.Core
         {
             Type = type;
             Color = color;
-            
+
             if (type == LightType.Directional)
             {
                 Direction = Vector3.Normalize(positionOrDirection);

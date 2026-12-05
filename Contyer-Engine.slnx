@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Contyer.CLI/Contyer.CLI.csproj" />
+  <Project Path="Contyer.Core/Contyer.Core.csproj" />
+  <Project Path="SoftEngine/SoftEngine.csproj" />
+</Solution>

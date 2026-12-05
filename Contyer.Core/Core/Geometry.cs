@@ -1,8 +1,8 @@
 using System;
 using System.Numerics;
-using SoftEngine.Math;
+using Contyer.Core.Math;
 
-namespace SoftEngine.Core
+namespace Contyer.Core.Core
 {
     public struct Vertex
     {
@@ -59,32 +59,26 @@ namespace SoftEngine.Core
             float half = size / 2f;
             var vertices = new Vertex[]
             {
-                // Front face (z = +half)
                 new Vertex(new Vector3(-half, -half, half), new Vector3(0, 0, 1), new Vector2(0, 1)),
                 new Vertex(new Vector3(half, -half, half), new Vector3(0, 0, 1), new Vector2(1, 1)),
                 new Vertex(new Vector3(half, half, half), new Vector3(0, 0, 1), new Vector2(1, 0)),
                 new Vertex(new Vector3(-half, half, half), new Vector3(0, 0, 1), new Vector2(0, 0)),
-                // Back face (z = -half)
                 new Vertex(new Vector3(half, -half, -half), new Vector3(0, 0, -1), new Vector2(0, 1)),
                 new Vertex(new Vector3(-half, -half, -half), new Vector3(0, 0, -1), new Vector2(1, 1)),
                 new Vertex(new Vector3(-half, half, -half), new Vector3(0, 0, -1), new Vector2(1, 0)),
                 new Vertex(new Vector3(half, half, -half), new Vector3(0, 0, -1), new Vector2(0, 0)),
-                // Left face (x = -half)
                 new Vertex(new Vector3(-half, -half, -half), new Vector3(-1, 0, 0), new Vector2(0, 1)),
                 new Vertex(new Vector3(-half, -half, half), new Vector3(-1, 0, 0), new Vector2(1, 1)),
                 new Vertex(new Vector3(-half, half, half), new Vector3(-1, 0, 0), new Vector2(1, 0)),
                 new Vertex(new Vector3(-half, half, -half), new Vector3(-1, 0, 0), new Vector2(0, 0)),
-                // Right face (x = +half)
                 new Vertex(new Vector3(half, -half, half), new Vector3(1, 0, 0), new Vector2(0, 1)),
                 new Vertex(new Vector3(half, -half, -half), new Vector3(1, 0, 0), new Vector2(1, 1)),
                 new Vertex(new Vector3(half, half, -half), new Vector3(1, 0, 0), new Vector2(1, 0)),
                 new Vertex(new Vector3(half, half, half), new Vector3(1, 0, 0), new Vector2(0, 0)),
-                // Top face (y = +half)
                 new Vertex(new Vector3(-half, half, half), new Vector3(0, 1, 0), new Vector2(0, 1)),
                 new Vertex(new Vector3(half, half, half), new Vector3(0, 1, 0), new Vector2(1, 1)),
                 new Vertex(new Vector3(half, half, -half), new Vector3(0, 1, 0), new Vector2(1, 0)),
                 new Vertex(new Vector3(-half, half, -half), new Vector3(0, 1, 0), new Vector2(0, 0)),
-                // Bottom face (y = -half)
                 new Vertex(new Vector3(-half, -half, -half), new Vector3(0, -1, 0), new Vector2(0, 1)),
                 new Vertex(new Vector3(half, -half, -half), new Vector3(0, -1, 0), new Vector2(1, 1)),
                 new Vertex(new Vector3(half, -half, half), new Vector3(0, -1, 0), new Vector2(1, 0)),
@@ -93,17 +87,11 @@ namespace SoftEngine.Core
 
             var faces = new Face[]
             {
-                // Front
                 new Face(0, 1, 2), new Face(0, 2, 3),
-                // Back
                 new Face(4, 5, 6), new Face(4, 6, 7),
-                // Left
                 new Face(8, 9, 10), new Face(8, 10, 11),
-                // Right
                 new Face(12, 13, 14), new Face(12, 14, 15),
-                // Top
                 new Face(16, 17, 18), new Face(16, 18, 19),
-                // Bottom
                 new Face(20, 21, 22), new Face(20, 22, 23),
             };
 
